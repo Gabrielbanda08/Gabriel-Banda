@@ -1,84 +1,75 @@
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There+!+👋;+I'm+Gabriel+Banda+!;" />
-</h1>
+<div align="center">
 
-###
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=220&section=header&text=Gabriel%20Banda&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Frontend%20Developer%20%7C%20Building%20Web%20Experiences&descAlignY=55&descSize=18" width="100%"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/vic1707/vic1707/blob/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/vic1707/vic1707/blob/output/github-snake.svg">
-  <img alt="github-snake" src="https://github.com/vic1707/vic1707/blob/output/github-snake.svg">
-</picture>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=30&pause=1000&color=B347FF&center=true&vCenter=true&random=false&width=600&height=60&separator=;&lines=Hi+There%2C+I'm+Gabriel+Banda;Frontend+Developer;Based+in+Zambezi%2C+Zambia;Building+modern+web+applications" alt="Typing SVG" />
+</a>
 
-###
+<br/>
 
-### LANGUAGES
+<img src="https://komarev.com/ghpvc/?username=Gabriel-Banda&label=Profile+Views&color=b347ff&style=for-the-badge" alt="profile views"/>
+<img src="https://img.shields.io/github/followers/Gabriel-Banda?label=Followers&style=for-the-badge&color=b347ff" alt="followers"/>
 
-<table align="center">
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" />
-      <br>HTML
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JS" width="65" height="65" />
-      <br>JS
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="Github" width="65" height="65" />
-      <br>Github
-    </td>
-    <td align="center" width="96">
-      <img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" width="48" height="48" alt="Git" />
-      <br>Git
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" />
-      <br>CSS
-    </td>
-  </tr>
-</table>
-
-###
-
-### GitHub Streak
-
-<!-- START Github Stats -->
-<p align="center">
- <h2 align="center">My Github Stats</h2>
-
-|My Github statistics|Most used languages|Streaks|
-|-|-|-|
-|[![Gabriel's github stats](https://github-readme-stats.vercel.app/api?username=Gabriel-Banda&show_icons=true&theme=dark&hide_title=true)](https://github.com/Cyebukayire)|[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel-Banda&show_icons=true&theme=dark&hide_title=true)](https://github.com/Musiv)|![Gabriel-Banda](https://github-readme-streak-stats.herokuapp.com/?user=Gabriel-Banda&theme=dark)
-
-<img src="https://i.imgur.com/dBaSKWF.gif" height="100" width="100%">
-<!-- End Github Stats -->
-
-<!-- START Contribution Graph SECTION -->
-<p align="center">
- <h2 align="center">Contribution Graph</h2>
-	
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gabriel-Banda&theme=gotham" align="center" />
-</p>
-	
-<p align="center">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gabriel-Banda&theme=gotham&hide_border=false&hide_title=false&area=true&custom_title=Total%20Contribution%20Graph%20In%20All%20Repo" width="95%" alt="activity graph">
-</p>
-
-
-<img src="https://i.imgur.com/dBaSKWF.gif" height="100" width="100%">
-<!-- END Contribution Graph SECTION -->
-
-###
-
-  <a href="https://visitcount.itsvg.in">
-    <img src="https://visitcount.itsvg.in/api?id=Gabriel-Banda&label=Profile%20Views&color=1&icon=2&pretty=true" />
-  </a>
 </div>
+
+<br/>
 
 <div align="center">
-  <img height="120" src="https://user-images.githubusercontent.com/123120185/257965076-a45fbf30-104f-4dea-b41f-4babd28f92d2.svg"  />
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 </div>
 
-[![wakatime](https://wakatime.com/badge/user/018af75d-16ab-465b-866a-0584a6a2e7f6/project/018af766-a94c-4e6d-879e-0bebed14b2cd.svg)](https://wakatime.com/badge/user/018af75d-16ab-465b-866a-0584a6a2e7f6/project/018af766-a94c-4e6d-879e-0bebed14b2cd)
+<br/>
+
+## <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-80d8-d8374c44284d.gif" width="30"/> About Me
+
+<img align="right" width="250" src="https://raw.githubusercontent.com/aditya-fauzan/aditya-fauzan/main/imgs/coding.gif" />
+
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" width="20"/> I build **polished, visually expressive web apps** — frontend focused.
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Direct%20Hit.png" width="20"/> Currently growing my skills and exploring new frontend technologies.
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Communication/Envelope.png" width="20"/> Reach me on GitHub — always open to collaborating on projects.
+
+<br clear="right"/>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="30"/> Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" />
+
+</div>
+
+<br/>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="30"/> GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Gabriel-Banda&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=b347ff&icon_color=E100FF&text_color=ffffff" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Gabriel-Banda&theme=radical&hide_border=true&background=0D1117&ring=B347FF&fire=E100FF&currStreakLabel=B347FF" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel-Banda&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=b347ff&text_color=ffffff" height="165"/>
+
+</div>
+
+<br/>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="30"/> Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Gabriel-Banda&theme=radical&no-frame=true&no-bg=true&margin-w=15&row=1" />
+</div>
+
+<br/>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="30"/> Activity Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gabriel-Banda&theme=react-dark&bg_color=0D1117&color=b347ff&line=E100FF&point=ffffff&hide_border=true&area=true" width="95%"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E100FF,100:7F00FF&height=150&section=footer" width="100%"/>
+</div>
